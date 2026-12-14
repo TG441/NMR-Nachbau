@@ -1,0 +1,7 @@
+*.vi      binary
+*.vim     binary
+*.ctl     binary
+*.lvclass binary
+*.lvlib   binary
+*.lvproj  binary
+*.tdms    binary

@@ -1,0 +1,6 @@
+# projektlokale LabVIEW-Einstellungen
+*.aliases
+*.lvlps
+# Build-Ausgaben und Messdaten
+builds/
+data/
