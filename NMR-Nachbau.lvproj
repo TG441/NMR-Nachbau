@@ -70,6 +70,10 @@
 		<Property Name="server.vi.callsEnabled" Type="Bool">true</Property>
 		<Property Name="server.vi.propertiesEnabled" Type="Bool">true</Property>
 		<Property Name="specify.custom.address" Type="Bool">false</Property>
+		<Item Name="HAL" Type="Folder">
+			<Item Name="Digitizer.lvclass" Type="LVClass" URL="../source/HAL/Digitizer/Digitizer.lvclass"/>
+		</Item>
+		<Item Name="FID Averaging Demo.vi" Type="VI" URL="../source/Demo/FID Averaging Demo.vi"/>
 		<Item Name="FID Parameters.ctl" Type="VI" URL="../source/Simulation/FID Parameters.ctl"/>
 		<Item Name="NMR Simulation.lvlib" Type="Library" URL="../source/Simulation/NMR Simulation.lvlib"/>
 		<Item Name="Dependencies" Type="Dependencies"/>
