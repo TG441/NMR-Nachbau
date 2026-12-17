@@ -57,9 +57,6 @@
 	<Property Name="utf.run.statusfile.flag" Type="Bool">false</Property>
 	<Property Name="utf.run.statusfile.path" Type="Path">test status log.txt</Property>
 	<Property Name="utf.run.timestamp.flag" Type="Bool">false</Property>
-	<Item Name="Typedefs" Type="Target Folder"/>
-	<Item Name="Simulation" Type="Target Folder"/>
-	<Item Name="Tests" Type="Target Folder"/>
 	<Item Name="My Computer" Type="My Computer">
 		<Property Name="server.app.propertiesEnabled" Type="Bool">true</Property>
 		<Property Name="server.control.propertiesEnabled" Type="Bool">true</Property>
@@ -72,6 +69,7 @@
 		<Property Name="specify.custom.address" Type="Bool">false</Property>
 		<Item Name="HAL" Type="Folder">
 			<Item Name="Digitizer.lvclass" Type="LVClass" URL="../source/HAL/Digitizer/Digitizer.lvclass"/>
+			<Item Name="Simulated Digitizer.lvclass" Type="LVClass" URL="../source/HAL/Simulated Digitizer/Simulated Digitizer.lvclass"/>
 		</Item>
 		<Item Name="FID Averaging Demo.vi" Type="VI" URL="../source/Demo/FID Averaging Demo.vi"/>
 		<Item Name="FID Parameters.ctl" Type="VI" URL="../source/Simulation/FID Parameters.ctl"/>

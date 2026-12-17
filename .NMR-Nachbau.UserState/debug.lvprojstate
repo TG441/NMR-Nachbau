@@ -1,5 +1,31 @@
 <Configuration>
   <Target name="My Computer">
     <EnableDebuggingForAllVIs>0</EnableDebuggingForAllVIs>
+    <VI name="NMR Simulation.lvlib:Simulate FID.vi">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+          <SignalUID value="2622"/>
+        </Generic>
+      </Probes>
+    </VI>
+    <VI name="Simulated Digitizer.lvclass:Acquire.vi">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+          <SignalUID value="834"/>
+        </Generic>
+      </Probes>
+    </VI>
   </Target>
 </Configuration>
